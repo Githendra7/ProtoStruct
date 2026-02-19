@@ -1,0 +1,10 @@
+# env files
+.env
+backend/.env
+
+# python
+__pycache__/
+*.pyc
+
+# node
+node_modules/
